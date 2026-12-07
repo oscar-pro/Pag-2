@@ -15,5 +15,6 @@ Permitir al usuario escojer.
 ## Ruta
     \Users\oscar\"retos de c"\"proyectos o tareas"\"03-Datos-y-memoria"
 ## Ejecución 
-Dentro de La ruta abre la consola y escribe
+Dentro de La ruta abre la consola y escribe.
+
     .\Cadenas.exe
